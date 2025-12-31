@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Result Calculator</string>
+
+    <!-- UI Labels and Titles -->
+    <string name="main_title">Student Result Calculator</string>
+    <string name="marks_instructions">Enter 3 course marks (0 - 100)</string>
+
+    <!-- Input Hints -->
+    <string name="student_name_hint">Student Name</string>
+    <string name="course1_mark_hint">Course 1 Mark</string>
+    <string name="course2_mark_hint">Course 2 Mark</string>
+    <string name="course3_mark_hint">Course 3 Mark</string>
+
+    <!-- Button Labels -->
+    <string name="calculate_button">Calculate</string>
+    <string name="clear_button">Clear</string>
+    <string name="send_email_button">Send Result by Email</string>
+
+    <!-- Result Labels -->
+    <string name="total_label">Total:</string>
+    <string name="average_label">Average:</string>
+    <string name="grade_label">Grade:</string>
+
+    <!-- Email Content -->
+    <string name="email_subject_template">Result for %1$s</string>
+    <string name="email_body_template">Hello,\n\nHere are the results for %1$s:\n\nTotal: %2$s\nAverage: %3$.2f\nGrade: %4$s\n\nThank you.</string>
+    <string name="email_chooser_title">Send Result via…</string>
+
+    <!-- Validation and Error Messages -->
+    <string name="error_empty_field">Please fill out all fields</string>
+    <string name="error_invalid_mark">Marks must be between 0 and 100</string>
+    <string name="error_no_results">Please calculate the results first</string>
+    <string name="error_no_email_clients">There are no email clients installed.</string>
+
+</resources>
